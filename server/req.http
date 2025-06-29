@@ -1,0 +1,20 @@
+###
+POST http://localhost:3000/user-api/user 
+
+### 
+POST http://localhost:3000/user-api/category
+
+###
+PUT http://localhost:3000/user-api/modCategory
+
+###
+GET http://localhost:3000/user-api/categories
+
+###
+POST http://localhost:3000/user-api/expense 
+
+###
+GET http://localhost:3000/user-api/expenses
+
+
+
